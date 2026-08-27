@@ -168,24 +168,6 @@ Page navigation
 Tooltips
 Drill-through analysis
 
-Dashboard Preview
-
-
-Executive Overview
-
-Add dashboard screenshot here.
-
-Sales Analysis
-
-Add dashboard screenshot here.
-
-Customer Analysis
-
-Add dashboard screenshot here.
-
-Profit & Performance
-
-Add dashboard screenshot here.
 
 
  How to Use
